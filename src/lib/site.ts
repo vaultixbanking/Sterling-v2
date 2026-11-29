@@ -32,7 +32,7 @@ export const company = {
   email: "support@sterlingedgetrade.com",
   phone: "+1 (888) 470-2255",
   phoneHref: "+18884702255",
-  url: "https://sterlingedgetrade.com",
+  url: "https://sterling-v2-six.vercel.app",
   address: "48 Wall Street, 11th Floor, New York, NY 10005",
   /** The same address split out for schema.org PostalAddress */
   addressParts: {
